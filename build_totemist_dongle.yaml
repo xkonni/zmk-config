@@ -8,9 +8,11 @@ include:
   - board: seeeduino_xiao_ble
     shield: totem_left totemist_dongle_peripheral_left
     artifact-name: totemist-dongle-left
+    cmake-args: -DEXTRA_DTC_OVERLAY_FILE=/tmp/zmk-config/config/totem_wakeup.overlay
   - board: seeeduino_xiao_ble
     shield: totem_right totemist_dongle_peripheral_right
     artifact-name: totemist-dongle-right
+    cmake-args: -DEXTRA_DTC_OVERLAY_FILE=/tmp/zmk-config/config/totem_wakeup.overlay
   - board: nice_nano_v2
     shield: settings_reset
     artifact-name: totemist-dongle-settings_reset
