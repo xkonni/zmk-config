@@ -43,17 +43,15 @@
             hold-trigger-on-release;
         };
 
-        /* A: left-hand rolls stay A; only shifted punctuation triggers hold. */
+        /* A: left-hand rolls stay A; opposite-hand keys trigger Shift immediately. */
         hml_a: behavior_hold_tap_a {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
             flavor = "balanced";
             tapping-term-ms = <250>;
             quick-tap-ms = <175>;
-            require-prior-idle-ms = <200>;
             bindings = <&kp>, <&kp>;
-            hold-trigger-key-positions = <RM4 RB2 RB3 RB4>;
-            hold-trigger-on-release;
+            hold-trigger-key-positions = <KEYS_R RH0 RH1 RH2>;
         };
 
         /* Right-hand HRMs. */
