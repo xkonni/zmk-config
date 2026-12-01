@@ -22,7 +22,7 @@ are manual.
 - [nice-view-glyphs](https://github.com/xkonni/nice-view-glyphs) — custom glyphs for nice!view
 - [nice-view-battery](https://github.com/infely/nice-view-battery) — battery widget for nice!view
 - [zmk-dongle-display](https://github.com/englmaxi/zmk-dongle-display) — dongle display support
-- [zmk-keyboards-totem](https://github.com/victorlucachi/zmk-keyboards-totem) — Totem shield definitions
+- [zmk-keyboards-totem](https://github.com/xkonni/zmk-keyboards-totem) — Totem shield definitions (fork of victorlucachi's module, with deep sleep wake source)
 
 ## Piantor Pro BT
 
