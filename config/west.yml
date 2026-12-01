@@ -26,7 +26,7 @@ manifest:
       revision: zmk-v0.3
     - name: zmk-keyboards-totem
       url: https://github.com/xkonni/zmk-keyboards-totem
-      revision: v0.3
+      revision: main
       path: modules/zmk-keyboards-totem
     - name: zmk-rgbled-widget
       remote: caksoylar
